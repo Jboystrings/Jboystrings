@@ -1,16 +1,23 @@
-## Hi there 👋
 
-<!--
-**Jboystrings/Jboystrings** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Jboystrings 👋
 
-Here are some ideas to get you started:
+### Aspiring Full-Stack Web Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a passionate learner interested in technology, web development, and digital innovation.
+
+🎓 Physics Education Student at Federal University of Lafia.
+
+🌱 Currently building my foundation in web development.
+
+💻 Interested in HTML, CSS, JavaScript and Full-Stack Development.
+
+🎯 My goal is to become a skilled developer and build useful digital solutions.
+
+### What I'm Learning
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+
+### Connect With Me
+- GitHub: https://github.com/Jboystrings
